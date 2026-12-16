@@ -28,7 +28,7 @@ Coding since I was 12, focused on low-latency systems, real-time AI inference, a
 | Project | Overview | Focus & Stack |
 | :--- | :--- | :--- |
 | **[Aimmy](https://github.com/TaylorIsBlue?tab=repositories)** | A **Universal Second Eye** for gamers with impairments, uses real-time AI object detection, custom sensitivity curves, and low-latency capture to assist with target acquisition. | `C#` `.NET` `ONNX Runtime` `Optimization` |
-| **[larp](https://github.com/larpcity/larp)** | Open-source translation layer, contributed tooling, repository workflow improvements, and AI-assisted code reviews & documentation. | `Translation Layer` `AI-Assisted Workflows` |
+| **larpcity** | Open-source translation layer, contributed tooling, repository workflow improvements, and AI-assisted code reviews & documentation. | `Translation Layer` `AI-Assisted Workflows` |
 
 ---
 
